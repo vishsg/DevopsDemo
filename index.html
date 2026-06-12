@@ -1,9 +1,96 @@
+<!DOCTYPE html>
 <html>
-  <head>
-  <title> My devops demo </title>
-  </head>
-  <body>
-    <h1> hello </h1>
-    <h2> CI/CD pipline </h2>
-  </body>
+<head>
+<title>My Food</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+/* Sidebar */
+.sidebar {
+  height: 100%;
+  width: 250px;
+  position: fixed;
+  background-color: #f1f1f1;
+  padding-top: 20px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 16px;
+  text-decoration: none;
+  color: black;
+}
+
+.sidebar a:hover {
+  background-color: #555;
+  color: white;
+}
+
+/* Main content */
+.main {
+  margin-left: 260px;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* Food grid */
+.grid {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  width: 30%;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <a href="#">Close Menu</a>
+  <a href="#">Food</a>
+  <a href="#">About</a>
+</div>
+
+<!-- Main content -->
+<div class="main">
+  <h1>My Food</h1>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/sandwich.jpg">
+      <h3>The Perfect Sandwich</h3>
+      <p>Just some random text</p>
+    </div>
+
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/cherries.jpg">
+      <h3>Cherries, interrupted</h3>
+      <p>What else?</p>
+    </div>
+
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/pasta.jpg">
+      <h3>Vegetable Pasta</h3>
+      <p>Delicious food</p>
+    </div>
+  </div>
+
+</div>
+
+</body>
 </html>
